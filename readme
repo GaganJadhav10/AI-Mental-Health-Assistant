@@ -471,21 +471,5 @@ pip install -r requirements.txt
 cd frontend
 rmdir /s /q node_modules
 npm install
-```
 
----
-
-## 📞 Support & Resources
-
-### Getting Help
-
-1. **Check this README first** - Most common issues are covered
-2. **Search existing GitHub issues**: https://github.com/ayushhirlekar/AI_Therapist/issues
-3. **Create a new issue** with:
-   - What you were trying to do
-   - What command you ran
-   - Full error message
-   - Your Windows version
-   - Python version (`python --version`)
-   - Node version (`node --version`)
 
